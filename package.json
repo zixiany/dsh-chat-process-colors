@@ -1,0 +1,50 @@
+{
+  "name": "dsh-chat-process-colors",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Per-type light ink colours for the DeepSeek Harness Chat view's process labels",
+  "license": "GPL-3.0-or-later",
+  "author": "zixiany <312738813@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zixiany/dsh-chat-process-colors.git"
+  },
+  "homepage": "https://github.com/zixiany/dsh-chat-process-colors#readme",
+  "bugs": {
+    "url": "https://github.com/zixiany/dsh-chat-process-colors/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "chat",
+    "theme",
+    "colors"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

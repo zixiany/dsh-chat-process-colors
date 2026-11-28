@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chat process colours",
+    "description": "Gives the Chat view's process labels light per-type ink: thinking, injected context, tool calls, commands, turn summary and failures. Colours are editable in Settings and never change backgrounds.",
+    "detail": "docs/DETAIL.md"
+  }
+}

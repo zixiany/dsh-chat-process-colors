@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0 — 2026-11-28
+
+- Ink the Chat view's process labels by type: thinking, context injection, tool calls,
+  commands, turn summary, failures and other process rows.
+- Separate tool-call sub-families (read / edit-write / shell / search) from the host's
+  `data-variant` classification, with a fallback tool colour.
+- Settings page with eleven swatches, hex inputs, enable switch, presets and reset.
+- Palette persisted as `palette.json` through one authenticated host route, with a
+  browser cache fallback.
