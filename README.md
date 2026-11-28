@@ -27,10 +27,19 @@ neutral. The Trajectory view is untouched.
 
 ## Install
 
-1. Clone or copy this directory to disk.
-2. In DeepSeek Harness, open **Plugins → Add plugin** and pick the directory, or call
-   the `install_bundle` tool with its absolute path.
-3. Reload the page once if the labels do not change immediately.
+In DeepSeek Harness, open **Plugins → Add plugin** and enter one of:
+
+- **The package name** — `dsh-chat-process-colors`, or
+  `dsh-chat-process-colors@0.1.0` to pin a version. This resolves from the npm registry
+  the profile is configured to use.
+- **The repository** — `github:zixiany/dsh-chat-process-colors`, or the URL
+  `https://github.com/zixiany/dsh-chat-process-colors`. pnpm clones it, so `git` must be
+  installed and GitHub reachable; a public repository needs no account.
+- **A local directory** — clone or copy this directory to disk, then choose it in the
+  same dialog, or call the `install_bundle` tool with its absolute path.
+
+Reload the page once if the labels do not change immediately. No build step and no npm
+dependencies.
 
 ## Colour model
 
