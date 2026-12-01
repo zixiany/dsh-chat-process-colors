@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-01
+
+- The Chinese README is now `README.md`, so GitHub and npm show it first; the English
+  text moved to `README.en.md`.
+
 ## 0.1.0 — 2026-11-28
 
 - Ink the Chat view's process labels by type: thinking, context injection, tool calls,
