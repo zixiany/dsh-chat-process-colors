@@ -1,6 +1,6 @@
 {
   "name": "dsh-chat-process-colors",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publishConfig": {
     "access": "public"
   },
@@ -42,6 +42,9 @@
     "README.en.md",
     "LICENSE"
   ],
+  "engines": {
+    "dsh": ">=0.2.2-0 <0.4.0-0"
+  },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {
